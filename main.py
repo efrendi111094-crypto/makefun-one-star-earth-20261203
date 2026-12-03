@@ -10,13 +10,14 @@ same bytes are produced on every run.
 
 import os
 
-# The review: two sentences, deadpan, one specific grievance (the hotel
-# shower with two settings), closing on a verdict a real review site
-# would publish. Invented here; 1-250 characters per the gate.
+# The review: two sentences, deadpan, one specific grievance (a hotel
+# shower whose two settings share one cheerful pictogram), closing on a
+# verdict a real review site would publish. Invented here; 1-250
+# characters per the gate.
 REVIEW = (
-    "The room itself was acceptable, but the shower had two settings "
-    "\u2014 scalding and arctic \u2014 and the front desk called this "
-    "'local character'. "
+    "The room was fine, but the shower had two settings "
+    "\u2014 scalding and arctic \u2014 and both knobs showed the same "
+    "smiling sun. "
     "One star; the asteroid belt had better plumbing."
 )
 
